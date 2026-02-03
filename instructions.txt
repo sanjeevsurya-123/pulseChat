@@ -1,0 +1,31 @@
+
+Gemini Pulse Chat - Run Instructions
+====================================
+
+Follow these steps to set up and run the application locally.
+
+1. PREREQUISITES
+   - Node.js installed on your machine.
+   - A modern web browser.
+
+2. BACKEND SETUP
+   - Navigate to the `backend/` directory.
+   - Run `npm install` to install dependencies (Express, Socket.io, Cors).
+   - Run `node server.js` to start the backend server on http://localhost:5000.
+
+3. FRONTEND SETUP
+   - The frontend is built with React. In your local development environment, ensure you have dependencies installed.
+   - Usually: `npm install`
+   - Start the development server: `npm start`
+   - The frontend will be accessible at http://localhost:3000 (standard React port).
+
+4. REAL-TIME CHAT
+   - Open the application in multiple browser tabs or different browsers.
+   - Enter a username for each instance.
+   - Send messages to see them appear instantly across all windows.
+   - Use "!ai [prompt]" to interact with the Gemini AI assistant.
+
+5. ARCHITECTURE NOTES
+   - The frontend communicates with the backend via WebSocket (Socket.io).
+   - The dark theme is implemented using Tailwind CSS for a modern, high-contrast UI.
+   - The Gemini API is integrated directly on the client side for AI-driven interactions.
